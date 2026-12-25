@@ -11,6 +11,12 @@ Android 13 ou plus récent est nécessaire.
 1. Téléchargez l'APK depuis la [dernière version](https://github.com/seb-perso-projects/GameCenter-releases/releases/latest).
 2. Ouvrez le fichier et autorisez votre navigateur à installer des applications si Android le demande.
 
+## Mises à jour
+
+Depuis la version 1.1, l'application vérifie à chaque ouverture si une nouvelle version est disponible sur GitHub et propose de l'installer. Rien d'autre n'est envoyé sur Internet.
+
+Si vous avez la version 1.0, installez la dernière version à la main, par-dessus l'ancienne : vos widgets sont conservés.
+
 ## Limite connue
 
 Après un redémarrage du téléphone, ouvrez l'application pour réactiver les alarmes en cours.
